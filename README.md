@@ -6,5 +6,5 @@ and messages are signed, every object declares whether a human or an AI
 agent produced it and users stay pseudonymous unless they choose otherwise.
 
 Paper: TrustNet whitepaper.pdf
-DOI: (add after Zenodo)
+DOI: https://doi.org/10.5281/zenodo.25378213
 Licence: CC BY 4.0
